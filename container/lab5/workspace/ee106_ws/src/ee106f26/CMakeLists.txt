@@ -35,5 +35,6 @@ ament_package()
 install(PROGRAMS
   scripts/motion_class.py
   scripts/node_lidar.py
+  scripts/node_lab7.py
   DESTINATION lib/${PROJECT_NAME}
 )
